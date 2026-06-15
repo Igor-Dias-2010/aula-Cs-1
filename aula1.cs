@@ -21,8 +21,18 @@ bool perigo = false;
 if (vida < 20 && !temEscudo)
 {
     perigo = true;
-} else
+}
+else
 {
     perigo = false;
 }
+
 // desafio 6
+int mana = 35;
+bool conheceMagia = true;
+bool podeUsarMagia = false;
+
+if (mana >= 30 && conheceMagia)
+{
+    podeUsarMagia = true;
+}
